@@ -1,0 +1,56 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f0f0f0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Interlocking diamond design based on reference image -->
+  <g filter="url(#glow)">
+    <!-- Top diamond piece -->
+    <path d="M20 2 L28 10 L20 18 L12 10 Z" 
+          fill="url(#logoGradient)" 
+          stroke="rgba(255,255,255,0.3)" 
+          stroke-width="0.5"/>
+    
+    <!-- Right diamond piece -->
+    <path d="M38 20 L30 12 L22 20 L30 28 Z" 
+          fill="url(#logoGradient)" 
+          stroke="rgba(255,255,255,0.3)" 
+          stroke-width="0.5"/>
+    
+    <!-- Bottom diamond piece -->
+    <path d="M20 38 L12 30 L20 22 L28 30 Z" 
+          fill="url(#logoGradient)" 
+          stroke="rgba(255,255,255,0.3)" 
+          stroke-width="0.5"/>
+    
+    <!-- Left diamond piece -->
+    <path d="M2 20 L10 28 L18 20 L10 12 Z" 
+          fill="url(#logoGradient)" 
+          stroke="rgba(255,255,255,0.3)" 
+          stroke-width="0.5"/>
+    
+    <!-- Central interlocking area -->
+    <rect x="12" y="12" width="16" height="16" 
+          fill="url(#logoGradient)" 
+          stroke="rgba(255,255,255,0.4)" 
+          stroke-width="0.5" 
+          rx="2"/>
+    
+    <!-- Inner diamond -->
+    <path d="M20 14 L26 20 L20 26 L14 20 Z" 
+          fill="rgba(255,255,255,0.9)" 
+          stroke="rgba(255,255,255,0.5)" 
+          stroke-width="0.5"/>
+  </g>
+</svg>
